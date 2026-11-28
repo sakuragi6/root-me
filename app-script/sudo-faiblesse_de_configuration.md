@@ -1,4 +1,4 @@
-# [Root-Me] App - Script — sudo wildcard
+# [Root-Me] App - Script — sudo - faiblesse de configuration
 
 ---
 
