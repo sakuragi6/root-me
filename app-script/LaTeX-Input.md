@@ -44,7 +44,7 @@
     fi
 ```
 
-Ici le code ne nous apprend pas grand chose, ce qui va être intéressant c'est plutôt les autres fichiers du dossier :
+Ici le code ne nous apprend pas grand chose d'exploitable, no-shell-escape bloque les possibilités d'utiliser des commandes shell dans notre fichier .tex, ce qui va être intéressant c'est plutôt les autres fichiers du dossier :
 
 ```bash
 app-script-ch23@challenge02:~$ ls -la
@@ -100,7 +100,7 @@ The flag is commented on the next line :
 Did you get it ?
 ```
 
-Oups, le flag est dans un commentaire, pas de soucis ! \verbatiminput pemet d'afficher le texte brut.
+Oups, le flag est dans un commentaire, pas de soucis ! \verbatiminput pemet d'afficher le texte brut. Contraitement à \input qui interprète le code LaTeX du fichier.
 
 Nouvel exploit :
 
@@ -128,5 +128,9 @@ Explication :
 ## 4. Solution
 
 Appliquer le principe du moindre privilège et ne jamais donner plus de droit que nécéssaire à LaTeX.
+
+Ne jamais compiler des documents contrôlés par un utilisateur avec des privilèges élevés.
+
+La désactivation de -shell-escape est une bonne mesure de sécurité, mais elle ne suffit pas à empêcher les accès non autorisés aux fichiers.
 
 ---
