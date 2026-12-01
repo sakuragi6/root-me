@@ -112,7 +112,7 @@ Explication :
 
 ---
 
-## 4\. Solution
+## 3\. Solution
 
 Filtrer les caractères spéciaux de l’entrée utilisateur.
 
