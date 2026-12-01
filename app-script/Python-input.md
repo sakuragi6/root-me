@@ -1,4 +1,4 @@
-# \[Root-Me\] App \- Script — Bash \- cron
+# \[Root-Me\] App \- Script — Python \- input()
 
 ---
 
